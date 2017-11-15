@@ -14,7 +14,7 @@ is the same as?
 
 ```html
 [Vegetarianism]
-  >< [Not-Vegetarianism]
+  >< [Omnivorism]
 ```
 
 ## What is the default direction of `-` and `+`?
