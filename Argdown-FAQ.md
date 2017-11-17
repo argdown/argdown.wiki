@@ -24,9 +24,9 @@ The longer answer is a little bit more complicated.
 
 ### Using `-`
 
-`-` can be used between (I am leaving out the line break and indentation for simplicity's sake):
+`-` can be used between:
 
-1. two statements `[E1] - [E2]`
+1. two statements `[E1] - [E2]` (in this FAQ I am leaving out the line break and indentation for simplicity's sake)
 2. two arguments (with or without reconstruction) `<E1> - <E2>`
 3. an argument and a statement (with or without reconstruction) `[E2] - <E1>`
 
