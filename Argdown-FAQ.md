@@ -18,9 +18,9 @@ is the same as?
 ```
 ### The short answer
 
-The short answer is: `-` is used for defining a contrary statement relation, `><` is used for defining a contradictory statement relation.
+The short answer is: `-` is used for defining a contrary statement relation, `><` is used for defining a contradictory statement relation. If you don't know the difference, you are probably just fine if you only use `-` and forget about `><`. The latter is only handy in special cases and only for logical experts.
 
-If we look closer, the answer is a little bit more complicated.
+The longer answer is a little bit more complicated.
 
 ### Using `-`
 
