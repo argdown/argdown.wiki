@@ -44,7 +44,7 @@ ad 3.) In case 3. how `[E1] - <E2>` will be interpreted depends on the state of 
 
 - `[E1] >< [E2]` means: If [E1] is true, [E2] is false. And if [E1] is false, [E2] is true.
 
-- `<E1> >< [E2]` or `[E2] >< \<E1\>` means: If \<E1\>'s conclusion is true, [E2] is false. And if \<E1\>'s conclusion is false, [E2] is true. Because one of the statements is used as a conclusion in the argument \<E1\>, this defines also a logically reconstructed attack relation of <E1>.
+- `<E1> >< [E2]` or `[E2] >< <E1>` means: If \<E1\>'s conclusion is true, [E2] is false. And if \<E1\>'s conclusion is false, [E2] is true. Because one of the statements is used as a conclusion in the argument \<E1\>, this defines also a logically reconstructed attack relation of <E1>.
 
 ## What is the default direction of `-` and `+`?
 
