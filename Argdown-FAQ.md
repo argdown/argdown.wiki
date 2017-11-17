@@ -34,9 +34,9 @@ ad 1.) In the first case `[A] - [B]` is interpreted as defining a contrary relat
 
 From the logical relation between sentences expressed in `[A] - [B]`, dialectical attack relations are derived, if B is a conclusion of an argument.
 
-ad 2.) In case 2.`<A> - <B>` will simply be interpreted as an "informal" attack relations that has not been logically reconstructed yet. We can not say which premise in <A> is attacked by <B>, we simply state, that some premise is.
+ad 2.) In case 2.`\<A\> - \<B\>` will simply be interpreted as an "informal" attack relations that has not been logically reconstructed yet. We can not say which premise in \<A\> is attacked by \<B\>, we simply state, that some premise is.
 
-ad 3.) In case 3. how '[A] - <B>' will be interpreted depends on the state of <B>. If it is not reconstructed, it will once again be simply interpreted as an informal dialectical attack relation. If <B> has been reconstructed, '[A] - <B>' is interpreted as expressing a contrary relation between <B>'s conclusion and [A] and thus also as a logically reconstructed dialectical attack relation of <B>.
+ad 3.) In case 3. how '[A] - \<B\>' will be interpreted depends on the state of \<B\>. If it is not reconstructed, it will once again be simply interpreted as an informal dialectical attack relation. If \<B\> has been reconstructed, '[A] - \<B\>' is interpreted as expressing a contrary relation between \<B\>'s conclusion and [A] and thus also as a logically reconstructed dialectical attack relation of \<B\>.
 
 ### Using `><`
 
@@ -44,7 +44,7 @@ ad 3.) In case 3. how '[A] - <B>' will be interpreted depends on the state of <B
 
 - `[A] >< [B]` means: If [A] is true, [B] is false. And if [A] is false, [B] is true.
 
-- `<A> >< [B]` or `[B] >< <A>` means: If <A>'s conclusion is true, [B] is false. And if <A>'s conclusion is false, [B] is true. Because one of the statements is used as a conclusion in the argument <A>, this defines also a logically reconstructed attack relation of <A>.
+- `<A> >< [B]` or `[B] >< <A>` means: If \<A\>'s conclusion is true, [B] is false. And if \<A\>'s conclusion is false, [B] is true. Because one of the statements is used as a conclusion in the argument \<A\>, this defines also a logically reconstructed attack relation of <A>.
 
 ## What is the default direction of `-` and `+`?
 
