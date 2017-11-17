@@ -36,7 +36,7 @@ From the logical relation between sentences expressed in `[E1] - [E2]`, dialecti
 
 ad 2.) In case 2.`<E1> - <E2>` will simply be interpreted as an "informal" attack relations that has not been logically reconstructed yet. We can not say which premise in <E1> is attacked by <E2>, we simply state, that some premise is.
 
-ad 3.) In case 3. how '[E1] - <E2>' will be interpreted depends on the state of <E2>. If it is not reconstructed, it will once again be simply interpreted as an informal dialectical attack relation. If <E2> has been reconstructed, '[E1] - <E2>' is interpreted as expressing a contrary relation between <E2>'s conclusion and [E1] and thus also as a logically reconstructed dialectical attack relation of <E2>.
+ad 3.) In case 3. how '[E1] - \<E2\>' will be interpreted depends on the state of <E2>. If it is not reconstructed, it will once again be simply interpreted as an informal dialectical attack relation. If <E2> has been reconstructed, '[E1] - \<E2\>' is interpreted as expressing a contrary relation between <E2>'s conclusion and [E1] and thus also as a logically reconstructed dialectical attack relation of <E2>.
 
 ### Using `><`
 
