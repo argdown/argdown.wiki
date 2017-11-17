@@ -32,7 +32,7 @@ If we look closer, the answer is a little bit more complicated.
 
 ad 1.) In the first case `[E1] - [E2]` is interpreted as defining a contrary relation between two statements A and B which means: If [E2] is true, then [E1] is false. Those schooled in logic will know that this does not also mean that if [E2] is false, [E1] will be true. The difference between a contrary and contradictory relation is precisely that this second relation is only implied by the latter, not the former.
 
-From the logical relation between sentences expressed in `[E1] - [E2]`, dialectical attack relations are derived, if B is a conclusion of an argument.
+From the logical relation between sentences expressed in `[E1] - [E2]`, dialectical attack relations are derived, if E2 is a conclusion of an argument.
 
 ad 2.) In case 2.`\<E1\> - \<E2\>` will simply be interpreted as an "informal" attack relations that has not been logically reconstructed yet. We can not say which premise in <E1> is attacked by \<E2\>, we simply state, that some premise is.
 
