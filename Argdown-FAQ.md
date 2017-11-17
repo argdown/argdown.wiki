@@ -48,8 +48,8 @@ ad 3.) In case 3. how `[E1] - <E2>` will be interpreted depends on the state of 
 
 ## What is the default direction of `-` and `+`?
 
-'-' is only a short form of '<-`
-'+' is only a short form of '<+'
+- `-` is only a short form of `<-`
+- `+` is only a short form of `<+`
 
-In all these cases the statement or argument of the current line is the source of the relation, while the parent statement or argument is the target. Thus, these relations define 'outgoing' relations for the element in the current line, while '->' and '+>' define 'incoming' relations of the element in the current line.
+In all these cases the statement or argument of the current line is the source of the relation, while the parent statement or argument is the target. Thus, these relations define 'outgoing' relations for the element in the current line, while `->` and `+>` define 'incoming' relations of the element in the current line.
 
